@@ -1,0 +1,67 @@
+# Môi trường, hệ thống & SSH (TUYỆT ĐỐI KHÔNG ĐẨY)
+.ssh/
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.gitconfig
+.Xauthority
+.xsessions-errors*
+.sudo_as_admin_successful
+.cache/
+.local/
+.config/
+ai_env/
+__pycache__/
+*.pyc
+*.pyo
+
+# File backup, log & dữ liệu thô
+*.bak
+*.bak*
+*.before_debug
+*.log
+*.jsonl
+*.csv
+*.npz
+*.joblib
+*.jpg
+*.jpeg
+*.png
+dataset/
+datn/
+faces_db/
+known_faces/
+tmp_captures/
+tmp_events/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Public/
+Videos/
+
+# Trọng số mô hình & encodings
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pickle
+
+# Cấu hình nhạy cảm / bí mật
+.env
+config_secret.py
+
+# Sửa lỗi chính tả và lọc nốt backup
+.xsession-errors*
+camera_telegram_bot.py.*
+sensor_seq/_old_archive/
+
+# Giữ code trong datn/, chỉ chặn file nặng/backup/cache
+!datn/
+datn/_old_archive/
+datn/__pycache__/
+datn/*.bak
+datn/*.onnx*
+datn/*.pt
